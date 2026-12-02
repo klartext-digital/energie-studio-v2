@@ -118,7 +118,7 @@ def fuss(tiefe):
       </svg>
       Nach oben
     </a>
-    <span class="footer__base">© 2026 Energie Studio AG · Windisch, Kanton Aargau</span>
+    <span class="footer__base">© 2026 Energie Studio AG · Baden, Kanton Aargau</span>
   </div>
 </footer>
 
@@ -143,7 +143,7 @@ def kontaktblock(tiefe):
         <p class="lead" style="margin-top:1.5rem">Schildern Sie uns kurz die Ausgangslage. Wir melden uns innerhalb von zwei Arbeitstagen.</p>
         <dl class="kontakt__list">
           <div class="kontakt__row"><dt class="kenn">E-Mail</dt><dd><a href="mailto:hello@energie-studio.ch">hello@energie-studio.ch</a></dd></div>
-          <div class="kontakt__row" style="border:0"><dt class="kenn">Standort</dt><dd>Windisch, Kanton Aargau</dd></div>
+          <div class="kontakt__row" style="border:0"><dt class="kenn">Standort</dt><dd>Baden, Kanton Aargau</dd></div>
         </dl>
       </div>
 """ + formular("      ") + """
